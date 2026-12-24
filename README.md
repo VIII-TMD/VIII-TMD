@@ -1,6 +1,6 @@
-<!-- 상단 웨이브 배너 (카스토리스 테마 퍼플 그라데이션 & Developer VIII 적용) -->
+<!-- 상단 배너 (Where Dawn Sleeps / Silvernia & Developer VIII) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1A47,50:6A4C93,100:B892FF&height=220&section=header&text=Castorice%20%E2%9C%A7&fontSize=55&fontColor=F3E8FF&animation=fadeIn&fontAlignY=38&desc=Amphoreus%20%7C%20Developer%20VIII&descAlignY=60&descSize=18" width="100%"/>
+  <img src="./banner.png" alt="Where Dawn Sleeps - Silvernia | Developer VIII" width="100%"/>
 </div>
 
 <!-- 🦋 나비 날아가는 이펙트 라인 -->
