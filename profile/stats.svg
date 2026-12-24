@@ -1,8 +1,8 @@
 
       <svg
-        width="467"
-        height="195"
-        viewBox="0 0 467 195"
+        width="500"
+        height="165"
+        viewBox="0 0 500 165"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #e8e4f5;
+            fill: #E6E4F2;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -22,7 +22,7 @@
           }
           
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #d5d0e6;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #B9B6D3;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -33,7 +33,7 @@
       animation: fadeInAnimation 0.3s ease-in-out forwards;
     }
     .rank-text {
-      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #d5d0e6;
+      font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #B9B6D3;
       animation: scaleInAnimation 0.3s ease-in-out forwards;
     }
     .rank-percentile-header {
@@ -46,18 +46,18 @@
     .not_bold { font-weight: 400 }
     .bold { font-weight: 700 }
     .icon {
-      fill: #8f7ae5;
+      fill: #8F86E0;
       display: block;
     }
 
     .rank-circle-rim {
-      stroke: #8f7ae5;
+      stroke: #C9C6E6;
       fill: none;
       stroke-width: 6;
       opacity: 0.2;
     }
     .rank-circle {
-      stroke: #8f7ae5;
+      stroke: #C9C6E6;
       stroke-dasharray: 250;
       fill: none;
       stroke-width: 6;
@@ -114,11 +114,11 @@
           class="card-bg"
           x="0.5"
           y="0.5"
-          rx="4.5"
+          rx="0"
           height="99%"
           stroke="#e4e2e2"
-          width="466"
-          fill="#0d0a1c"
+          width="499"
+          fill="#0D0A1E"
           stroke-opacity="0"
         />
 
@@ -144,7 +144,7 @@
         >
           
     <g data-testid="rank-circle"
-          transform="translate(390.5, 47.5)">
+          transform="translate(423.5, 32.5)">
         <circle class="rank-circle-rim" cx="-10" cy="8" r="40" />
         <circle class="rank-circle" cx="-10" cy="8" r="40" />
         <g class="rank-text">
@@ -171,7 +171,7 @@
         data-testid="stars"
       >0</text>
     </g>
-  </g><g transform="translate(0, 25)">
+  </g><g transform="translate(0, 20)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -186,7 +186,7 @@
         data-testid="commits"
       >17</text>
     </g>
-  </g><g transform="translate(0, 50)">
+  </g><g transform="translate(0, 40)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -201,7 +201,7 @@
         data-testid="prs"
       >0</text>
     </g>
-  </g><g transform="translate(0, 75)">
+  </g><g transform="translate(0, 60)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
@@ -216,7 +216,7 @@
         data-testid="issues"
       >0</text>
     </g>
-  </g><g transform="translate(0, 100)">
+  </g><g transform="translate(0, 80)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
       
     <svg data-testid="icon" class="icon" viewBox="0 0 16 16" version="1.1" width="16" height="16">
