@@ -27,9 +27,9 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=VIII-TMD&langs_count=2&card_width=500&hide_border=true&border_radius=0&bg_color=0D0A1E&title_color=E6E4F2&text_color=B9B6D3
+          options: username=VIII-TMD&langs_count=2&hide=jupyter notebook,html,css&card_width=500&hide_border=true&border_radius=0&bg_color=0D0A1E&title_color=E6E4F2&text_color=B9B6D3
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: true
 
       - name: Commit cards
