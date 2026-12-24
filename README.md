@@ -1,6 +1,6 @@
 <div align="center">
 <img src="./banner.png" alt="Where Dawn Sleeps - Silvernia | Developer VIII" width="100%" align="top"/>
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=500&size=20&duration=4000&pause=1200&color=D9D6EC&background=0D0A1E&center=true&vCenter=true&width=846&height=64&lines=Welcome+to+Silvernia;Code+like+a+butterfly+in+Silvernia" alt="Welcome to Silvernia" width="100%" align="top"/>
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=500&size=20&duration=4000&pause=1200&color=D9D6EC&background=0D0A1E&center=true&vCenter=true&width=846&height=64&lines=Welcome+to+Silvernia;Code+like+a+raven+in+Silvernia" alt="Welcome to Silvernia" width="100%" align="top"/>
 <img src="./about.png" alt="About Me - 죽음이, 우릴 지켜주길. 현재 코드를 공부하고 있습니다. 파이썬을 주로 다룹니다. Contact: Secret. Favorite Game: Honkai: Star Rail (Castorice)" width="100%" align="top"/>
 <img src="./skills.png" alt="Tech Stack - Python, JavaScript, React, Git" width="100%" align="top"/>
 <img src="./stats.png" alt="GitHub Stats" width="100%" align="top"/>
